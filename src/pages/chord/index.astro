@@ -1,27 +1,29 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
+// Content below the intro is copied verbatim from Chord's landing page
+// (sylience-ai/chord frontend/src/components/landing/*). Do not edit it.
 const steps = [
   {
-    title: 'Create a discussion and share the link',
-    body: 'Someone told Chord what decision the team needed to make or what topic they were trying to reach consensus on, then shared the discussion link with the team, for example in their Zoom or Meet chat.',
+    title: 'Create a new discussion and share the link',
+    description: 'Tell Chord what decision your team needs to make or what topic you’re trying to get to consensus on. Share the discussion link with your team, for example, in your Zoom or Meet chat.',
   },
   {
     title: 'Everyone chats one-on-one with Chord, in parallel',
-    body: 'Each participant joined the discussion and shared their thoughts with Chord in a one-on-one chat. Chord tailored its questions to each participant to understand their context and perspectives.',
+    description: 'Each participant joins the discussion and shares their thoughts with Chord in a one-on-one chat. Chord tailors its questions to each participant to understand their context and perspectives.',
   },
   {
-    title: 'Chord helps the group resolve disagreements',
-    body: 'Chord routed relevant information and perspectives between participants, so everyone stayed focused on the parts of the discussion most relevant to them.',
+    title: 'Chord helps the group resolve disagreements and establish consensus',
+    description: 'Chord routes relevant information and perspectives between the participants. Everyone stays focused on the aspects of the discussion most relevant to them.',
   },
   {
-    title: 'The group endorses a consensus statement',
-    body: 'Chord drafted a consensus statement as a record of the decision. Each participant explicitly endorsed it, or the discussion continued until remaining disagreements were resolved.',
+    title: 'Chord produces a consensus statement as a record of the decision',
+    description: 'Each participant explicitly endorses the consensus, or the discussion continues to resolve any remaining disagreements.',
   },
 ];
 ---
 
-<BaseLayout title="Chord - Sylience" description="Chord was the platform for orchestrated communication, built by Sylience. It is no longer running.">
+<BaseLayout title="Chord - Sylience" description="Chord was a platform for orchestrated communication, built by Sylience. It is no longer running.">
   <div class="sunset-notice" role="status">
     <p class="sunset-notice-title">Chord is no longer running.</p>
     <p>Chord was shut down in December 2026. Thank you to everyone who used it.</p>
@@ -32,42 +34,63 @@ const steps = [
 
   <h1>Chord</h1>
 
-  <p class="about-intro">Chord was the platform for orchestrated communication, built by Sylience. It used AI to parallelize group discussions, helping teams make better decisions, faster.</p>
+  <p class="about-intro">Chord was a platform for orchestrated communication, built by Sylience. It used AI to parallelize group discussions, helping teams make better decisions, faster. The following content was taken from Chord’s about page and is stored here for posterity.</p>
 
-  <h2 class="section-heading">Meetings are fundamentally inefficient</h2>
+  <div class="chord-archive">
+    <h2 class="section-heading">Make better decisions, faster</h2>
 
-  <p>The way groups have communicated for millennia suffers from a fundamental flaw: we can only have one conversation at a time. That makes our discussions:</p>
+    <p class="intro">Parallelize your group discussions with AI-orchestrated communication</p>
 
-  <dl class="chord-points">
-    <dt>Serialized</dt>
-    <dd>One person speaks at a time. As you add more participants, meetings take longer and longer.</dd>
-    <dt>Broadcast</dt>
-    <dd>Everyone hears the same information, whether or not that's what's most valuable to them.</dd>
-  </dl>
+    <h2 class="section-heading">Traditional meetings are fundamentally inefficient</h2>
 
-  <h2 class="section-heading">AI enables a new paradigm</h2>
+    <p>The way groups have communicated for millennia suffers from a fundamental flaw: we can only have one conversation at a time. This means our discussions are:</p>
 
-  <p>Unlike humans, AIs can have multiple conversations at once while retaining full context across those conversations. With Chord, each participant had a one-on-one conversation with an AI facilitator, and the facilitator routed relevant information between participants in real time. That made discussions:</p>
+    <dl class="chord-points">
+      <dt>Serialized</dt>
+      <dd>One person speaks at a time. As you add more participants, meetings take longer and longer.</dd>
+      <dt>Broadcast</dt>
+      <dd>Everyone hears the same information, whether or not that's what's most valuable to them.</dd>
+    </dl>
 
-  <dl class="chord-points">
-    <dt>Parallelized</dt>
-    <dd>Everyone spoke to the facilitator at the same time, making full use of everyone's bandwidth.</dd>
-    <dt>Personalized</dt>
-    <dd>Each person was fully engaged, focusing on what they had to share and what they needed to know.</dd>
-  </dl>
+    <ul class="chord-callouts">
+      <li>Long-running meetings</li>
+      <li>Delayed decisions</li>
+      <li>Frustrated participants</li>
+    </ul>
 
-  <p>The AI facilitated; the humans decided.</p>
+    <h2 class="section-heading">AI enables a new paradigm</h2>
 
-  <h2 class="section-heading">How it worked</h2>
+    <p>Unlike humans, AIs can have multiple conversations at once while retaining full context across those conversations.</p>
 
-  <ol class="chord-steps">
-    {steps.map((step) => (
-      <li>
-        <div class="chord-step-title">{step.title}</div>
-        <p>{step.body}</p>
-      </li>
-    ))}
-  </ol>
+    <p>With Chord, each participant has a one-on-one conversation with an AI facilitator, and the facilitator routes relevant information between participants in real time. This means discussions are:</p>
 
-  <p class="chord-more">Read more about why we built Chord on the <a href="/about">About</a> page, or reach us at <a href="mailto:hello@sylience.com">hello@sylience.com</a>.</p>
+    <dl class="chord-points">
+      <dt>Parallelized</dt>
+      <dd>Everyone speaks to the facilitator at the same time, making full use of everyone's bandwidth.</dd>
+      <dt>Personalized</dt>
+      <dd>Each person is fully engaged, focusing on what they have to share, and what they need to know.</dd>
+    </dl>
+
+    <ul class="chord-callouts">
+      <li>Less time in meetings</li>
+      <li>Richer shared context</li>
+      <li>Better decisions</li>
+    </ul>
+
+    <h2 class="section-heading">How it works</h2>
+
+    <ol class="chord-steps">
+      {steps.map((step) => (
+        <li>
+          <div class="chord-step-title">{step.title}</div>
+          <p>{step.description}</p>
+        </li>
+      ))}
+    </ol>
+
+    <div class="chord-signoff">
+      <div class="chord-signoff-name">Chord</div>
+      <div>The platform for orchestrated communication</div>
+    </div>
+  </div>
 </BaseLayout>

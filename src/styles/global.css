@@ -416,8 +416,42 @@ footer a:hover { color: var(--color-primary); }
 
 .chord-steps p { margin-bottom: 0; }
 
-.chord-more {
+.chord-archive {
   margin-top: 2rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid rgba(42, 56, 48, 0.08);
+}
+
+.chord-callouts {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.chord-callouts li {
+  margin-bottom: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  padding: 0.35rem 0.9rem;
+  border: 1px solid rgba(42, 56, 48, 0.2);
+  border-radius: 100px;
+}
+
+.chord-signoff {
+  margin-top: 2.5rem;
   padding-top: 1.5rem;
   border-top: 1px solid rgba(42, 56, 48, 0.08);
+  text-align: center;
+  color: var(--color-muted);
+}
+
+.chord-signoff-name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
 }

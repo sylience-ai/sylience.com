@@ -342,3 +342,82 @@ footer a:hover { color: var(--color-primary); }
 .encouragement {
   margin-top: 1rem;
 }
+
+/* Chord page */
+.sunset-notice {
+  padding: 1rem 1.25rem;
+  margin-bottom: 2.5rem;
+  background: rgba(42, 56, 48, 0.05);
+  border: 1px solid rgba(42, 56, 48, 0.15);
+  border-left: 3px solid var(--color-primary);
+  border-radius: 8px;
+}
+
+.sunset-notice p { margin-bottom: 0.25rem; }
+.sunset-notice p:last-child { margin-bottom: 0; }
+
+.sunset-notice-title {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.chord-points {
+  margin: 0 0 1.25rem;
+  padding-left: 1.25rem;
+  border-left: 2px solid rgba(42, 56, 48, 0.15);
+}
+
+.chord-points dt {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.chord-points dd {
+  margin-bottom: 0.75rem;
+}
+
+.chord-points dd:last-child { margin-bottom: 0; }
+
+.chord-steps {
+  list-style: none;
+  padding-left: 0;
+  counter-reset: step;
+}
+
+.chord-steps li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 2.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.chord-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: 6px;
+  background: var(--color-primary);
+  color: var(--color-bg);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chord-step-title {
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0.2rem;
+  padding-top: 0.2rem;
+}
+
+.chord-steps p { margin-bottom: 0; }
+
+.chord-more {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(42, 56, 48, 0.08);
+}
